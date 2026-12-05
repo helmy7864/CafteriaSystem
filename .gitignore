@@ -1,0 +1,4 @@
+# Local database credentials
+src/config.php
+.vscode/
+.DS_Store
